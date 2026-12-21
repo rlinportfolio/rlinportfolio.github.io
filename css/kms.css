@@ -1,0 +1,605 @@
+/* KMS Account Details case study. Mirrors keybank.css so the page matches the other case studies. */
+
+body.kms-page {
+    background: white;
+    color: black;
+}
+
+body.kms-page #about-popup:not(.is-open) {
+    display: none;
+}
+
+body.kms-page #about-popup.is-open {
+    display: flex;
+}
+
+.kms-main {
+    width: 100%;
+    padding-top: 80px;
+}
+
+/* Hero panel */
+
+.kms-panel {
+    box-sizing: border-box;
+    width: auto;
+    margin-right: 24px;
+    padding: 96px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 40%;
+    align-items: center;
+    column-gap: 80px;
+    background: black;
+    color: white;
+    border-top-right-radius: 24px;
+}
+
+.kms-left,
+.kms-details,
+.kms-meta,
+.kms-meta-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.kms-left,
+.kms-details {
+    align-items: flex-start;
+    min-width: 0;
+}
+
+.kms-left {
+    gap: 48px;
+}
+
+.kms-number {
+    margin: 0;
+}
+
+.kms-icon {
+    width: 56px;
+    height: auto;
+    margin: 0 0 24px;
+}
+
+.kms-title {
+    margin: 0 0 24px;
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 1;
+}
+
+.kms-subtitle {
+    max-width: 468px;
+    margin: 0;
+    color: var(--textOnBlack);
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+/* The card screenshots sit on a light gray background, so they get a matching frame. */
+.kms-result {
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 24px;
+    padding: 48px 32px;
+    background: #F3F5F6;
+    border-top-right-radius: 24px;
+}
+
+.kms-result img {
+    display: block;
+    flex: 1 1 0;
+    min-width: 0;
+    max-width: 240px;
+    height: auto;
+}
+
+/* Role / timeline / background */
+
+.kms-info,
+.kms-overview,
+.kms-design-process,
+.kms-usability-tests,
+.kms-final-design,
+.kms-findings {
+    display: flex;
+    width: 100%;
+}
+
+.kms-meta,
+.kms-background,
+.kms-label,
+.kms-content {
+    box-sizing: border-box;
+    border-bottom: 1px solid black;
+}
+
+.kms-meta,
+.kms-label {
+    flex: 0 0 339px;
+    width: 339px;
+    min-width: 0;
+    border-right: 1px solid black;
+}
+
+.kms-meta {
+    gap: 48px;
+    padding: 72px 48px 72px 96px;
+}
+
+.kms-meta-group {
+    gap: 8px;
+}
+
+.kms-background,
+.kms-content {
+    flex: 1;
+    min-width: 0;
+    padding: 72px 120px 72px 48px;
+}
+
+.kms-label {
+    padding: 72px 96px 48px;
+}
+
+.kms-label h2 {
+    position: relative;
+    top: -3px;
+    margin: 0;
+    color: var(--primary);
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 1;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.kms-meta h2,
+.kms-background h2,
+.kms-content h2 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1;
+}
+
+.kms-background h2,
+.kms-content h2 {
+    margin-bottom: 24px;
+}
+
+.kms-content h3 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1;
+}
+
+.kms-content h4 {
+    margin: 0 0 8px;
+    color: black;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.7;
+}
+
+.kms-meta p,
+.kms-background p,
+.kms-content p,
+.kms-content li {
+    margin: 0;
+    color: var(--textOnWhite);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.kms-content ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.kms-content strong {
+    color: black;
+    font-weight: 400;
+}
+
+/* Overview */
+
+.kms-overview-group {
+    margin-bottom: 96px;
+}
+
+.kms-overview-results {
+    box-sizing: border-box;
+    width: calc(100% + 120px);
+    padding: 36px 120px 36px 36px;
+    background: black;
+    color: white;
+    border-top-left-radius: 24px;
+}
+
+.kms-overview-results p {
+    color: var(--textOnBlack);
+}
+
+.kms-overview-results strong {
+    color: white;
+}
+
+/* Design process: Version A / Version B */
+
+.kms-versions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 24px;
+}
+
+.kms-version {
+    box-sizing: border-box;
+    min-width: 0;
+    padding: 24px;
+    border: 1px solid black;
+}
+
+.kms-version > p {
+    margin: 24px 0;
+}
+
+.kms-version-image {
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 32px 24px;
+    background: #F3F5F6;
+}
+
+.kms-version-image img {
+    display: block;
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+}
+
+.kms-version-lists {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-top: 24px;
+}
+
+.kms-version-lists ul {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* Usability tests */
+
+.kms-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    column-gap: 48px;
+    row-gap: 24px;
+    margin-top: 24px;
+}
+
+.kms-content .kms-stat-value {
+    color: black;
+    font-size: 20px;
+    line-height: 1.2;
+}
+
+.kms-usability-section {
+    margin-top: 72px;
+}
+
+.kms-usability-section > p + p,
+.kms-usability-section > p + ul {
+    margin-top: 16px;
+}
+
+.kms-usability-section > ul {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.kms-rounds {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.kms-round {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 24px;
+    border: 1px solid black;
+}
+
+.kms-round h3 {
+    margin-bottom: 8px;
+}
+
+.kms-content .kms-round-prompt {
+    padding-left: 16px;
+    border-left: 2px solid var(--primary);
+    font-style: italic;
+}
+
+.kms-content .kms-highlight {
+    margin-top: 48px;
+    color: black;
+    font-size: 20px;
+    line-height: 1.7;
+}
+
+/* Final design */
+
+.kms-content .kms-final-design-copy {
+    margin-bottom: 24px;
+}
+
+/* Native image is ~340px wide, so it's shown at that size to stay sharp. */
+.kms-final-design-image {
+    padding: 48px 24px;
+}
+
+.kms-final-design-image img {
+    max-width: 340px;
+}
+
+/* Key findings */
+
+.kms-findings-list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* Space Next Steps from anything placed above it in the Conclusion. */
+.kms-content > * + .kms-next-steps {
+    margin-top: 96px;
+}
+
+/* Footer (same as the other case studies) */
+
+/* This footer shows all four projects, so on wide screens the cards shrink
+   to fit beside the black identity block (which takes 30% of the width).
+   The icon scales with the card. Below 1200px the footer stacks and the
+   cards go back to the standard 240px. */
+.kms-footer {
+    --kms-study-size: clamp(160px, calc((70vw - 168px) / 4), 240px);
+    box-sizing: border-box;
+    display: flex;
+    width: 100%;
+    background: white;
+    color: black;
+}
+
+.kms-footer-identity {
+    box-sizing: border-box;
+    display: flex;
+    flex: 0 0 30%;
+    align-items: center;
+    width: 30%;
+    min-width: 0;
+    padding: 24px 80px 0 96px;
+    background: black;
+    color: white;
+    border-top-right-radius: 24px;
+}
+
+.kms-footer-identity-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    width: 100%;
+}
+
+.kms-footer-signature {
+    display: block;
+    width: 200px;
+    filter: invert(1);
+}
+
+.kms-footer-links {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    margin-top: 48px;
+}
+
+.kms-footer-links .main-link {
+    color: white;
+    background: transparent;
+    border: 0;
+    outline: 0;
+    cursor: pointer;
+    font-family: "DM Sans", sans-serif;
+    text-align: right;
+}
+
+.kms-footer-links .link-trace {
+    width: 100%;
+    height: 100%;
+}
+
+.kms-footer-projects {
+    box-sizing: border-box;
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    min-width: 0;
+    gap: 32px;
+    justify-content: flex-end;
+    margin-left: 48px;
+    padding: 24px 0;
+}
+
+.kms-footer-projects .study {
+    flex: 0 0 var(--kms-study-size);
+    min-width: 0;
+    color: inherit;
+    text-decoration: none;
+}
+
+.kms-footer-projects .study-number {
+    margin: 0 0 8px;
+    color: var(--primary);
+}
+
+.kms-footer-projects .study-title {
+    margin: 8px 0 0;
+}
+
+.kms-footer-projects .study-graphic {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--kms-study-size);
+    height: var(--kms-study-size);
+    cursor: pointer;
+    background: black;
+    border: 1px solid black;
+    border-top-right-radius: 24px;
+}
+
+.kms-footer-projects .study-icon {
+    width: calc(var(--kms-study-size) / 3);
+    max-width: 80px;
+    height: auto;
+}
+
+.kms-footer-projects .study:hover .study-graphic,
+.kms-footer-projects .study:focus-visible .study-graphic {
+    background: white;
+}
+
+/* Tablet */
+
+@media screen and (max-width: 1200px) {
+    .kms-panel {
+        margin-right: 12px;
+        padding: 64px 48px 64px 24px;
+        column-gap: 48px;
+    }
+
+    .kms-info,
+    .kms-overview,
+    .kms-design-process,
+    .kms-usability-tests,
+    .kms-final-design,
+    .kms-findings,
+    .kms-footer {
+        flex-direction: column;
+    }
+
+    .kms-meta,
+    .kms-label {
+        flex: 0 0 auto;
+        width: auto;
+        padding-left: 24px;
+        padding-right: 24px;
+        border-right: 0;
+    }
+
+    .kms-background,
+    .kms-content {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .kms-label h2 {
+        text-align: left;
+    }
+
+    .kms-overview-results {
+        width: calc(100% + 24px);
+        padding-right: 48px;
+    }
+
+    .kms-footer-identity {
+        flex: 0 0 auto;
+        width: 100%;
+        padding: 48px 12px;
+    }
+
+    .kms-footer-identity-content {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .kms-footer-links {
+        margin-top: 0;
+    }
+
+    .kms-footer-projects {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        align-items: flex-start;
+        margin-left: 0;
+        padding: 24px;
+    }
+
+    /* Stacked footer: the cards get the full width, so all four share one row. */
+    .kms-footer {
+        --kms-study-size: clamp(140px, calc((100vw - 144px) / 4), 240px);
+    }
+}
+
+/* Phone */
+
+@media screen and (max-width: 767px) {
+    .kms-panel {
+        padding: 48px 48px 48px 24px;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 48px;
+    }
+
+    .kms-meta,
+    .kms-background,
+    .kms-label,
+    .kms-content {
+        padding: 48px 24px;
+    }
+
+    .kms-overview-group {
+        margin-bottom: 64px;
+    }
+
+    .kms-overview-results {
+        margin-right: -24px;
+        padding: 36px 48px 36px 24px;
+    }
+
+    .kms-result {
+        padding: 32px 16px;
+        gap: 16px;
+    }
+
+    .kms-versions {
+        grid-template-columns: 1fr;
+    }
+
+    /* Phone: one standard 240px card per row, centered, like the other case studies. */
+    .kms-footer {
+        --kms-study-size: 240px;
+    }
+
+    .kms-footer-projects {
+        flex: 1;
+        justify-content: center;
+        padding: 48px 24px;
+    }
+}
