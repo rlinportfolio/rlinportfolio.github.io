@@ -340,6 +340,33 @@ body.kms-page #about-popup.is-open {
     line-height: 1.7;
 }
 
+/* User feedback */
+
+/* Needs .kms-usability-section in front to beat the section's default 8px list gap. */
+.kms-usability-section > .kms-feedback-list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-top: 16px;
+}
+
+.kms-feedback-quote {
+    display: block;
+    margin-top: 8px;
+    font-style: italic;
+}
+
+/* Screenshot is 872px wide; shown no larger than that so it stays sharp. */
+.kms-feedback-image {
+    box-sizing: border-box;
+    display: block;
+    width: 100%;
+    max-width: 872px;
+    height: auto;
+    margin-top: 16px;
+    border: 1px solid black;
+}
+
 /* Final design */
 
 .kms-content .kms-final-design-copy {
@@ -357,7 +384,8 @@ body.kms-page #about-popup.is-open {
 
 /* Key findings */
 
-.kms-findings-list {
+.kms-findings-list,
+.kms-usability-section > .kms-findings-list {
     display: flex;
     flex-direction: column;
     gap: 24px;
