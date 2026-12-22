@@ -18,7 +18,7 @@ body.kms-page {
     margin-right: 24px;
     padding: 96px;
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 40%;
+    grid-template-columns: minmax(0, 1fr) 45%;
     align-items: center;
     column-gap: 80px;
     background: black;
@@ -76,17 +76,33 @@ body.kms-page {
     justify-content: center;
     align-items: flex-start;
     gap: 24px;
-    padding: 48px 32px;
-    background: #F3F5F6;
-    border-top-right-radius: 24px;
+    padding: 0 0 0 8%;
 }
 
-.kms-result img {
+/* Layered hero: the Version A cards sit exactly over their spot in the full-page
+   screenshot (top-left), then scale up so they pop out of the dashboard. */
+.kms-layered {
+    position: relative;
+    width: 80%;
+    margin-left: auto;
+}
+
+.kms-layered-page {
     display: block;
-    flex: 1 1 0;
-    min-width: 0;
-    max-width: 240px;
+    width: 100%;
     height: auto;
+    border: 1px solid #DDE1E4;
+}
+
+.kms-layered-card {
+    position: absolute;
+    left: 0.32%;
+    top: 5.15%;
+    width: 27.5%;
+    height: auto;
+    transform: scale(1.25);
+    transform-origin: 100% 100%;
+    filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.18));
 }
 
 /* Role / timeline / background */
@@ -342,9 +358,12 @@ body.kms-page {
     margin-top: 16px;
 }
 
+/* Same blue rule as the test prompts. */
 .kms-feedback-quote {
     display: block;
     margin-top: 8px;
+    padding-left: 16px;
+    border-left: 2px solid var(--primary);
     font-style: italic;
 }
 
@@ -363,6 +382,15 @@ body.kms-page {
 
 .kms-content .kms-final-design-copy {
     margin-bottom: 24px;
+}
+
+/* When the participant quote follows the copy, the quote carries the gap to the image. */
+.kms-content .kms-final-design-copy:has(+ .kms-final-design-quote) {
+    margin-bottom: 0;
+}
+
+.kms-content .kms-final-design-quote {
+    margin: 8px 0 24px;
 }
 
 /* Native image is ~340px wide, so it's shown at that size to stay sharp. */
@@ -512,6 +540,19 @@ body.kms-page {
         column-gap: 48px;
     }
 
+    /* Tablet and phone: the hero image group sits on the left instead of the right.
+       The 5.5% padding leaves just enough room for the enlarged cards, so their left
+       edge lines up with the hero text. */
+    .kms-result {
+        justify-content: flex-start;
+        padding-left: 5.5%;
+        padding-top: 48px;
+    }
+
+    .kms-layered {
+        margin-left: 0;
+    }
+
     .kms-info,
     .kms-overview,
     .kms-design-process,
@@ -604,7 +645,6 @@ body.kms-page {
     }
 
     .kms-result {
-        padding: 32px 16px;
         gap: 16px;
     }
 
