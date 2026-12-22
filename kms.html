@@ -35,7 +35,7 @@
 				<div class="kms-details">
 					<img class="kms-icon" src="./assets/key.png" alt="KeyBank logo">
 					<h1 class="kms-title">KMS Account Details</h1>
-					<p class="kms-subtitle">Testing two different designs that show a user’s account details and merchant number.</p>
+					<p class="kms-subtitle">A/B testing two account detail designs: how consistency and grouping improve scanning.</p>
 				</div>
 			</div>
 			<div class="kms-result">
@@ -48,7 +48,7 @@
 			<div class="kms-meta">
 				<div class="kms-meta-group"><h2>Role</h2><p>UI Designer and Researcher</p></div>
 				<div class="kms-meta-group"><h2>Contributors</h2><p>Elena Koo (UI Designer)<br>Evan Skorepa (UI Designer and Researcher)</p></div>
-				<div class="kms-meta-group"><h2>Timeline</h2><p>Nov 2026 - Dec 2026 (1 month)</p></div>
+				<div class="kms-meta-group"><h2>Timeline</h2><p>Nov 2026 - Dec 2026 <span style="white-space: nowrap;">(1 month)</span></p></div>
 				<div class="kms-meta-group"><h2>Tools</h2><p>Figma, Figma Make, UserTesting</p></div>
 				<div class="kms-meta-group"><h2>Platform</h2><p>Web</p></div>
 			</div>
@@ -71,7 +71,7 @@
 				</div>
 				<div class="kms-overview-results">
 					<h2>Results</h2>
-					<p>1. Designed and tested an alternate version of the account details (Version B) that attaches the account numbers directly to the company card.<br><br>2. Version A had a <strong>93% task success rate (5/5 average confidence)</strong> and Version B had <strong>82% (4.55/5 average confidence)</strong>.<br><br>3. Kept the <strong>existing separate card (Version A)</strong>, since it performed as well as or better than the alternate design and stays consistent with the checking and savings accounts.</p>
+					<p>1. Designed and tested an alternate version of the account details (Version B) that attaches the account numbers directly to the company card.<br><br>2. Version A had a <strong>93% task success rate (5/5 average confidence)</strong> and Version B had <strong>82% (4.55/5 average confidence)</strong>.<br><br>3. Kept the <strong>existing separate card (Version A)</strong>, since it performed marginally better than the alternate design, groups the account details for easier scanning, and stays consistent with the checking and savings accounts.</p>
 				</div>
 			</div>
 		</section>
@@ -90,13 +90,14 @@
 								<h4>Pros</h4>
 								<ul>
 									<li>Consistent with the checking and savings accounts, which show the details as a separate card.</li>
+									<li>A separate card groups the account details together, which may make them easier to scan.</li>
 									<li>Common with other banks.</li>
 								</ul>
 							</div>
 							<div>
 								<h4>Cons</h4>
 								<ul>
-									<li>Separating the details may create distinction, but may also increase the time it takes to find this information.</li>
+									<li>Because the account details aren’t attached to the company card, it may be less intuitive to connect them to the account they belong to.</li>
 								</ul>
 							</div>
 						</div>
@@ -110,7 +111,6 @@
 								<h4>Pros</h4>
 								<ul>
 									<li>Account numbers and details are attached directly to the account, which groups them.</li>
-									<li>Grouping may be more intuitive for users to find this information.</li>
 									<li>Common with other banks.</li>
 								</ul>
 							</div>
@@ -160,19 +160,19 @@
 					<h2>Test Rounds</h2>
 					<div class="kms-rounds">
 						<article class="kms-round">
-							<h3>Test 1: Error</h3>
+							<h3>Test 1: Prototype Error Skewed Results</h3>
 							<p class="kms-round-prompt">“Find the full merchant number of the Pinnacle Dynamic Solutions merchant account.”</p>
 							<p><strong>42% success rate</strong> for Version A and <strong>57% success rate</strong> for Version B.</p>
 							<p>We found that the Figma Make prototype had an inconsistency error with the merchant number, so we reran the test.</p>
 						</article>
 						<article class="kms-round">
-							<h3>Test 2: Rewording</h3>
+							<h3>Test 2: Vague Prompt Confused Users</h3>
 							<p class="kms-round-prompt">“Find the full merchant number of the Pinnacle Dynamic Solutions merchant account.”</p>
 							<p><strong>46% success rate</strong> for Version A and <strong>33% success rate</strong> for Version B.</p>
 							<p>We found that the wording was not specific enough for users to complete the task.</p>
 						</article>
 						<article class="kms-round">
-							<h3>Test 3: Final Test</h3>
+							<h3>Test 3: Reworked Prompt</h3>
 							<p class="kms-round-prompt">“Enter the password to enter the prototype. Imagine you are a business owner and need to locate the Merchant Number for your business Pinnacle Dynamic Solutions. Navigate through the prototype to an area where you can find and copy the full 12-digit Merchant Number for that business. Once found, copy the full 12-digit Merchant Number as you will need it for the next question.”</p>
 							<p><strong>93% success rate</strong> for Version A (15 participants, 5/5 average confidence) and <strong>82% success rate</strong> for Version B (11 participants, 4.55/5 average confidence), a difference of only one participant.</p>
 							<p>There was minimal disparity between the time it took participants to reach the success URL and the time it took them to enter the number, an average of about 30–35 seconds.</p>
@@ -184,7 +184,7 @@
 					<h2>User Feedback</h2>
 					<p>When asked what could be improved about the experience:</p>
 					<ul class="kms-feedback-list">
-						<li><strong>39% of participants</strong> across both tests said it was already good and didn’t need improvements.<span class="kms-feedback-quote">“It was probably as easy as it needed to be.”</span></li>
+						<li><strong>39%</strong> across both tests said it was already good and didn’t need improvements.<span class="kms-feedback-quote">“It was probably as easy as it needed to be.”</span></li>
 						<li><strong>27%</strong> wished the merchant number was more prominently displayed or easily accessible.<span class="kms-feedback-quote">“Although I was able to find it, having a clearly labeled section with the full merchant number displayed prominently [and] a one-click copy button would make the process faster and more intuitive.”</span></li>
 						<li><strong>12%</strong> said the Merchant Center link was confusing next to the merchant account link.<img class="kms-feedback-image" src="./assets/kms/merchant-center-link.png" alt="Merchant accounts row showing the Pinnacle Dynamic Merchant Services account link next to a Merchant Center button"></li>
 						<li><strong>15%</strong> left the feedback section blank.</li>
@@ -205,7 +205,7 @@
 			<div class="kms-label"><h2>Final Design</h2></div>
 			<div class="kms-content">
 				<h2>Version A</h2>
-				<p class="kms-final-design-copy">We kept Version A because it stays consistent with the checking and savings accounts and performed just as well as, if not better than, Version B.</p>
+				<p class="kms-final-design-copy">We kept Version A because it performed marginally better than Version B, stays consistent with the checking and savings accounts, and groups the account details in their own card, which makes them slightly easier to find.</p>
 				<div class="kms-version-image kms-final-design-image"><img src="./assets/kms/kms-A.png" alt="Final design: merchant services card with a separate Account Info widget below it"></div>
 			</div>
 		</section>

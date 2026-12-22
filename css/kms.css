@@ -5,14 +5,6 @@ body.kms-page {
     color: black;
 }
 
-body.kms-page #about-popup:not(.is-open) {
-    display: none;
-}
-
-body.kms-page #about-popup.is-open {
-    display: flex;
-}
-
 .kms-main {
     width: 100%;
     padding-top: 80px;
@@ -73,7 +65,7 @@ body.kms-page #about-popup.is-open {
     max-width: 468px;
     margin: 0;
     color: var(--textOnBlack);
-    font-size: 14px;
+    font-size: 16px;
     line-height: 1.4;
 }
 
@@ -181,7 +173,7 @@ body.kms-page #about-popup.is-open {
 .kms-content h4 {
     margin: 0 0 8px;
     color: black;
-    font-size: 14px;
+    font-size: 16px;
     font-weight: 400;
     line-height: 1.7;
 }
@@ -192,7 +184,7 @@ body.kms-page #about-popup.is-open {
 .kms-content li {
     margin: 0;
     color: var(--textOnWhite);
-    font-size: 14px;
+    font-size: 16px;
     line-height: 1.7;
 }
 
